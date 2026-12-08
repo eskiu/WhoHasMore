@@ -1,0 +1,3252 @@
+[
+ {
+  "name": "Afghanistan",
+  "alpha2Code": "AF",
+  "population": 38928341,
+  "region": "Asia",
+  "translations": {
+   "es": "Afganistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/af.png",
+   "svg": "https://flagcdn.com/af.svg"
+  }
+ },
+ {
+  "name": "Åland Islands",
+  "alpha2Code": "AX",
+  "population": 28875,
+  "region": "Europe",
+  "translations": {
+   "es": "Alandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ax.png",
+   "svg": "https://flagcdn.com/ax.svg"
+  }
+ },
+ {
+  "name": "Albania",
+  "alpha2Code": "AL",
+  "population": 2837743,
+  "region": "Europe",
+  "translations": {
+   "es": "Albania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/al.png",
+   "svg": "https://flagcdn.com/al.svg"
+  }
+ },
+ {
+  "name": "Algeria",
+  "alpha2Code": "DZ",
+  "population": 43851043,
+  "region": "Africa",
+  "translations": {
+   "es": "Argelia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dz.png",
+   "svg": "https://flagcdn.com/dz.svg"
+  }
+ },
+ {
+  "name": "American Samoa",
+  "alpha2Code": "AS",
+  "population": 55197,
+  "region": "Oceania",
+  "translations": {
+   "es": "Samoa Americana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/as.png",
+   "svg": "https://flagcdn.com/as.svg"
+  }
+ },
+ {
+  "name": "Andorra",
+  "alpha2Code": "AD",
+  "population": 77265,
+  "region": "Europe",
+  "translations": {
+   "es": "Andorra"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ad.png",
+   "svg": "https://flagcdn.com/ad.svg"
+  }
+ },
+ {
+  "name": "Angola",
+  "alpha2Code": "AO",
+  "population": 32866268,
+  "region": "Africa",
+  "translations": {
+   "es": "Angola"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ao.png",
+   "svg": "https://flagcdn.com/ao.svg"
+  }
+ },
+ {
+  "name": "Anguilla",
+  "alpha2Code": "AI",
+  "population": 13452,
+  "region": "Americas",
+  "translations": {
+   "es": "Anguilla"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ai.png",
+   "svg": "https://flagcdn.com/ai.svg"
+  }
+ },
+ {
+  "name": "Antarctica",
+  "alpha2Code": "AQ",
+  "population": 1000,
+  "region": "Polar",
+  "translations": {
+   "es": "Antártida"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/aq.png",
+   "svg": "https://flagcdn.com/aq.svg"
+  }
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "alpha2Code": "AG",
+  "population": 97928,
+  "region": "Americas",
+  "translations": {
+   "es": "Antigua y Barbuda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ag.png",
+   "svg": "https://flagcdn.com/ag.svg"
+  }
+ },
+ {
+  "name": "Argentina",
+  "alpha2Code": "AR",
+  "population": 45376763,
+  "region": "Americas",
+  "translations": {
+   "es": "Argentina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ar.png",
+   "svg": "https://flagcdn.com/ar.svg"
+  }
+ },
+ {
+  "name": "Armenia",
+  "alpha2Code": "AM",
+  "population": 2963234,
+  "region": "Asia",
+  "translations": {
+   "es": "Armenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/am.png",
+   "svg": "https://flagcdn.com/am.svg"
+  }
+ },
+ {
+  "name": "Aruba",
+  "alpha2Code": "AW",
+  "population": 106766,
+  "region": "Americas",
+  "translations": {
+   "es": "Aruba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/aw.png",
+   "svg": "https://flagcdn.com/aw.svg"
+  }
+ },
+ {
+  "name": "Australia",
+  "alpha2Code": "AU",
+  "population": 25687041,
+  "region": "Oceania",
+  "translations": {
+   "es": "Australia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/au.png",
+   "svg": "https://flagcdn.com/au.svg"
+  }
+ },
+ {
+  "name": "Austria",
+  "alpha2Code": "AT",
+  "population": 8917205,
+  "region": "Europe",
+  "translations": {
+   "es": "Austria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/at.png",
+   "svg": "https://flagcdn.com/at.svg"
+  }
+ },
+ {
+  "name": "Azerbaijan",
+  "alpha2Code": "AZ",
+  "population": 10110116,
+  "region": "Asia",
+  "translations": {
+   "es": "Azerbaiyán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/az.png",
+   "svg": "https://flagcdn.com/az.svg"
+  }
+ },
+ {
+  "name": "Bahamas",
+  "alpha2Code": "BS",
+  "population": 393248,
+  "region": "Americas",
+  "translations": {
+   "es": "Bahamas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bs.png",
+   "svg": "https://flagcdn.com/bs.svg"
+  }
+ },
+ {
+  "name": "Bahrain",
+  "alpha2Code": "BH",
+  "population": 1701583,
+  "region": "Asia",
+  "translations": {
+   "es": "Bahrein"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bh.png",
+   "svg": "https://flagcdn.com/bh.svg"
+  }
+ },
+ {
+  "name": "Bangladesh",
+  "alpha2Code": "BD",
+  "population": 164689383,
+  "region": "Asia",
+  "translations": {
+   "es": "Bangladesh"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bd.png",
+   "svg": "https://flagcdn.com/bd.svg"
+  }
+ },
+ {
+  "name": "Barbados",
+  "alpha2Code": "BB",
+  "population": 287371,
+  "region": "Americas",
+  "translations": {
+   "es": "Barbados"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bb.png",
+   "svg": "https://flagcdn.com/bb.svg"
+  }
+ },
+ {
+  "name": "Belarus",
+  "alpha2Code": "BY",
+  "population": 9398861,
+  "region": "Europe",
+  "translations": {
+   "es": "Bielorrusia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/by.png",
+   "svg": "https://flagcdn.com/by.svg"
+  }
+ },
+ {
+  "name": "Belgium",
+  "alpha2Code": "BE",
+  "population": 11555997,
+  "region": "Europe",
+  "translations": {
+   "es": "Bélgica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/be.png",
+   "svg": "https://flagcdn.com/be.svg"
+  }
+ },
+ {
+  "name": "Belize",
+  "alpha2Code": "BZ",
+  "population": 397621,
+  "region": "Americas",
+  "translations": {
+   "es": "Belice"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bz.png",
+   "svg": "https://flagcdn.com/bz.svg"
+  }
+ },
+ {
+  "name": "Benin",
+  "alpha2Code": "BJ",
+  "population": 12123198,
+  "region": "Africa",
+  "translations": {
+   "es": "Benín"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bj.png",
+   "svg": "https://flagcdn.com/bj.svg"
+  }
+ },
+ {
+  "name": "Bermuda",
+  "alpha2Code": "BM",
+  "population": 63903,
+  "region": "Americas",
+  "translations": {
+   "es": "Bermudas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bm.png",
+   "svg": "https://flagcdn.com/bm.svg"
+  }
+ },
+ {
+  "name": "Bhutan",
+  "alpha2Code": "BT",
+  "population": 771612,
+  "region": "Asia",
+  "translations": {
+   "es": "Bután"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bt.png",
+   "svg": "https://flagcdn.com/bt.svg"
+  }
+ },
+ {
+  "name": "Bolivia (Plurinational State of)",
+  "alpha2Code": "BO",
+  "population": 11673029,
+  "region": "Americas",
+  "translations": {
+   "es": "Bolivia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bo.png",
+   "svg": "https://flagcdn.com/bo.svg"
+  }
+ },
+ {
+  "name": "Bonaire, Sint Eustatius and Saba",
+  "alpha2Code": "BQ",
+  "population": 17408,
+  "region": "Americas",
+  "translations": {
+   "es": "Bonaire, Sint Eustatius and Saba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bq.png",
+   "svg": "https://flagcdn.com/bq.svg"
+  }
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "alpha2Code": "BA",
+  "population": 3280815,
+  "region": "Europe",
+  "translations": {
+   "es": "Bosnia y Herzegovina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ba.png",
+   "svg": "https://flagcdn.com/ba.svg"
+  }
+ },
+ {
+  "name": "Botswana",
+  "alpha2Code": "BW",
+  "population": 2351625,
+  "region": "Africa",
+  "translations": {
+   "es": "Botswana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bw.png",
+   "svg": "https://flagcdn.com/bw.svg"
+  }
+ },
+ {
+  "name": "Bouvet Island",
+  "alpha2Code": "BV",
+  "population": 0,
+  "region": "Polar",
+  "translations": {
+   "es": "Isla Bouvet"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bv.png",
+   "svg": "https://flagcdn.com/bv.svg"
+  }
+ },
+ {
+  "name": "Brazil",
+  "alpha2Code": "BR",
+  "population": 212559409,
+  "region": "Americas",
+  "translations": {
+   "es": "Brasil"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/br.png",
+   "svg": "https://flagcdn.com/br.svg"
+  }
+ },
+ {
+  "name": "British Indian Ocean Territory",
+  "alpha2Code": "IO",
+  "population": 3000,
+  "region": "Africa",
+  "translations": {
+   "es": "Territorio Británico del Océano Índico"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/io.png",
+   "svg": "https://flagcdn.com/io.svg"
+  }
+ },
+ {
+  "name": "United States Minor Outlying Islands",
+  "alpha2Code": "UM",
+  "population": 300,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Ultramarinas Menores de Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/um.png",
+   "svg": "https://flagcdn.com/um.svg"
+  }
+ },
+ {
+  "name": "Virgin Islands (British)",
+  "alpha2Code": "VG",
+  "population": 30237,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Vírgenes del Reino Unido"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vg.png",
+   "svg": "https://flagcdn.com/vg.svg"
+  }
+ },
+ {
+  "name": "Virgin Islands (U.S.)",
+  "alpha2Code": "VI",
+  "population": 106290,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Vírgenes de los Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vi.png",
+   "svg": "https://flagcdn.com/vi.svg"
+  }
+ },
+ {
+  "name": "Brunei Darussalam",
+  "alpha2Code": "BN",
+  "population": 437483,
+  "region": "Asia",
+  "translations": {
+   "es": "Brunei"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bn.png",
+   "svg": "https://flagcdn.com/bn.svg"
+  }
+ },
+ {
+  "name": "Bulgaria",
+  "alpha2Code": "BG",
+  "population": 6927288,
+  "region": "Europe",
+  "translations": {
+   "es": "Bulgaria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bg.png",
+   "svg": "https://flagcdn.com/bg.svg"
+  }
+ },
+ {
+  "name": "Burkina Faso",
+  "alpha2Code": "BF",
+  "population": 20903278,
+  "region": "Africa",
+  "translations": {
+   "es": "Burkina Faso"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bf.png",
+   "svg": "https://flagcdn.com/bf.svg"
+  }
+ },
+ {
+  "name": "Burundi",
+  "alpha2Code": "BI",
+  "population": 11890781,
+  "region": "Africa",
+  "translations": {
+   "es": "Burundi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bi.png",
+   "svg": "https://flagcdn.com/bi.svg"
+  }
+ },
+ {
+  "name": "Cambodia",
+  "alpha2Code": "KH",
+  "population": 16718971,
+  "region": "Asia",
+  "translations": {
+   "es": "Camboya"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kh.png",
+   "svg": "https://flagcdn.com/kh.svg"
+  }
+ },
+ {
+  "name": "Cameroon",
+  "alpha2Code": "CM",
+  "population": 26545864,
+  "region": "Africa",
+  "translations": {
+   "es": "Camerún"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cm.png",
+   "svg": "https://flagcdn.com/cm.svg"
+  }
+ },
+ {
+  "name": "Canada",
+  "alpha2Code": "CA",
+  "population": 38005238,
+  "region": "Americas",
+  "translations": {
+   "es": "Canadá"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ca.png",
+   "svg": "https://flagcdn.com/ca.svg"
+  }
+ },
+ {
+  "name": "Cabo Verde",
+  "alpha2Code": "CV",
+  "population": 555988,
+  "region": "Africa",
+  "translations": {
+   "es": "Cabo Verde"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cv.png",
+   "svg": "https://flagcdn.com/cv.svg"
+  }
+ },
+ {
+  "name": "Cayman Islands",
+  "alpha2Code": "KY",
+  "population": 65720,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Caimán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ky.png",
+   "svg": "https://flagcdn.com/ky.svg"
+  }
+ },
+ {
+  "name": "Central African Republic",
+  "alpha2Code": "CF",
+  "population": 4829764,
+  "region": "Africa",
+  "translations": {
+   "es": "República Centroafricana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cf.png",
+   "svg": "https://flagcdn.com/cf.svg"
+  }
+ },
+ {
+  "name": "Chad",
+  "alpha2Code": "TD",
+  "population": 16425859,
+  "region": "Africa",
+  "translations": {
+   "es": "Chad"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/td.png",
+   "svg": "https://flagcdn.com/td.svg"
+  }
+ },
+ {
+  "name": "Chile",
+  "alpha2Code": "CL",
+  "population": 19116209,
+  "region": "Americas",
+  "translations": {
+   "es": "Chile"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cl.png",
+   "svg": "https://flagcdn.com/cl.svg"
+  }
+ },
+ {
+  "name": "China",
+  "alpha2Code": "CN",
+  "population": 1402112000,
+  "region": "Asia",
+  "translations": {
+   "es": "China"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cn.png",
+   "svg": "https://flagcdn.com/cn.svg"
+  }
+ },
+ {
+  "name": "Christmas Island",
+  "alpha2Code": "CX",
+  "population": 2072,
+  "region": "Oceania",
+  "translations": {
+   "es": "Isla de Navidad"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cx.png",
+   "svg": "https://flagcdn.com/cx.svg"
+  }
+ },
+ {
+  "name": "Cocos (Keeling) Islands",
+  "alpha2Code": "CC",
+  "population": 550,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Cocos o Islas Keeling"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cc.png",
+   "svg": "https://flagcdn.com/cc.svg"
+  }
+ },
+ {
+  "name": "Colombia",
+  "alpha2Code": "CO",
+  "population": 50882884,
+  "region": "Americas",
+  "translations": {
+   "es": "Colombia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/co.png",
+   "svg": "https://flagcdn.com/co.svg"
+  }
+ },
+ {
+  "name": "Comoros",
+  "alpha2Code": "KM",
+  "population": 869595,
+  "region": "Africa",
+  "translations": {
+   "es": "Comoras"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/km.png",
+   "svg": "https://flagcdn.com/km.svg"
+  }
+ },
+ {
+  "name": "Congo",
+  "alpha2Code": "CG",
+  "population": 5518092,
+  "region": "Africa",
+  "translations": {
+   "es": "Congo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cg.png",
+   "svg": "https://flagcdn.com/cg.svg"
+  }
+ },
+ {
+  "name": "Congo (Democratic Republic of the)",
+  "alpha2Code": "CD",
+  "population": 89561404,
+  "region": "Africa",
+  "translations": {
+   "es": "Congo (Rep. Dem.)"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cd.png",
+   "svg": "https://flagcdn.com/cd.svg"
+  }
+ },
+ {
+  "name": "Cook Islands",
+  "alpha2Code": "CK",
+  "population": 18100,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Cook"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ck.png",
+   "svg": "https://flagcdn.com/ck.svg"
+  }
+ },
+ {
+  "name": "Costa Rica",
+  "alpha2Code": "CR",
+  "population": 5094114,
+  "region": "Americas",
+  "translations": {
+   "es": "Costa Rica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cr.png",
+   "svg": "https://flagcdn.com/cr.svg"
+  }
+ },
+ {
+  "name": "Croatia",
+  "alpha2Code": "HR",
+  "population": 4047200,
+  "region": "Europe",
+  "translations": {
+   "es": "Croacia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hr.png",
+   "svg": "https://flagcdn.com/hr.svg"
+  }
+ },
+ {
+  "name": "Cuba",
+  "alpha2Code": "CU",
+  "population": 11326616,
+  "region": "Americas",
+  "translations": {
+   "es": "Cuba"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cu.png",
+   "svg": "https://flagcdn.com/cu.svg"
+  }
+ },
+ {
+  "name": "Curaçao",
+  "alpha2Code": "CW",
+  "population": 155014,
+  "region": "Americas",
+  "translations": {
+   "es": "Curaçao"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cw.png",
+   "svg": "https://flagcdn.com/cw.svg"
+  }
+ },
+ {
+  "name": "Cyprus",
+  "alpha2Code": "CY",
+  "population": 1207361,
+  "region": "Europe",
+  "translations": {
+   "es": "Chipre"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cy.png",
+   "svg": "https://flagcdn.com/cy.svg"
+  }
+ },
+ {
+  "name": "Czech Republic",
+  "alpha2Code": "CZ",
+  "population": 10698896,
+  "region": "Europe",
+  "translations": {
+   "es": "República Checa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/cz.png",
+   "svg": "https://flagcdn.com/cz.svg"
+  }
+ },
+ {
+  "name": "Denmark",
+  "alpha2Code": "DK",
+  "population": 5831404,
+  "region": "Europe",
+  "translations": {
+   "es": "Dinamarca"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dk.png",
+   "svg": "https://flagcdn.com/dk.svg"
+  }
+ },
+ {
+  "name": "Djibouti",
+  "alpha2Code": "DJ",
+  "population": 988002,
+  "region": "Africa",
+  "translations": {
+   "es": "Yibuti"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dj.png",
+   "svg": "https://flagcdn.com/dj.svg"
+  }
+ },
+ {
+  "name": "Dominica",
+  "alpha2Code": "DM",
+  "population": 71991,
+  "region": "Americas",
+  "translations": {
+   "es": "Dominica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/dm.png",
+   "svg": "https://flagcdn.com/dm.svg"
+  }
+ },
+ {
+  "name": "Dominican Republic",
+  "alpha2Code": "DO",
+  "population": 10847904,
+  "region": "Americas",
+  "translations": {
+   "es": "República Dominicana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/do.png",
+   "svg": "https://flagcdn.com/do.svg"
+  }
+ },
+ {
+  "name": "Ecuador",
+  "alpha2Code": "EC",
+  "population": 17643060,
+  "region": "Americas",
+  "translations": {
+   "es": "Ecuador"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ec.png",
+   "svg": "https://flagcdn.com/ec.svg"
+  }
+ },
+ {
+  "name": "Egypt",
+  "alpha2Code": "EG",
+  "population": 102334403,
+  "region": "Africa",
+  "translations": {
+   "es": "Egipto"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/eg.png",
+   "svg": "https://flagcdn.com/eg.svg"
+  }
+ },
+ {
+  "name": "El Salvador",
+  "alpha2Code": "SV",
+  "population": 6486201,
+  "region": "Americas",
+  "translations": {
+   "es": "El Salvador"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sv.png",
+   "svg": "https://flagcdn.com/sv.svg"
+  }
+ },
+ {
+  "name": "Equatorial Guinea",
+  "alpha2Code": "GQ",
+  "population": 1402985,
+  "region": "Africa",
+  "translations": {
+   "es": "Guinea Ecuatorial"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gq.png",
+   "svg": "https://flagcdn.com/gq.svg"
+  }
+ },
+ {
+  "name": "Eritrea",
+  "alpha2Code": "ER",
+  "population": 5352000,
+  "region": "Africa",
+  "translations": {
+   "es": "Eritrea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/er.png",
+   "svg": "https://flagcdn.com/er.svg"
+  }
+ },
+ {
+  "name": "Estonia",
+  "alpha2Code": "EE",
+  "population": 1331057,
+  "region": "Europe",
+  "translations": {
+   "es": "Estonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ee.png",
+   "svg": "https://flagcdn.com/ee.svg"
+  }
+ },
+ {
+  "name": "Ethiopia",
+  "alpha2Code": "ET",
+  "population": 114963583,
+  "region": "Africa",
+  "translations": {
+   "es": "Etiopía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/et.png",
+   "svg": "https://flagcdn.com/et.svg"
+  }
+ },
+ {
+  "name": "Falkland Islands (Malvinas)",
+  "alpha2Code": "FK",
+  "population": 2563,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Malvinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fk.png",
+   "svg": "https://flagcdn.com/fk.svg"
+  }
+ },
+ {
+  "name": "Faroe Islands",
+  "alpha2Code": "FO",
+  "population": 48865,
+  "region": "Europe",
+  "translations": {
+   "es": "Islas Faroe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fo.png",
+   "svg": "https://flagcdn.com/fo.svg"
+  }
+ },
+ {
+  "name": "Fiji",
+  "alpha2Code": "FJ",
+  "population": 896444,
+  "region": "Oceania",
+  "translations": {
+   "es": "Fiyi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fj.png",
+   "svg": "https://flagcdn.com/fj.svg"
+  }
+ },
+ {
+  "name": "Finland",
+  "alpha2Code": "FI",
+  "population": 5530719,
+  "region": "Europe",
+  "translations": {
+   "es": "Finlandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fi.png",
+   "svg": "https://flagcdn.com/fi.svg"
+  }
+ },
+ {
+  "name": "France",
+  "alpha2Code": "FR",
+  "population": 67391582,
+  "region": "Europe",
+  "translations": {
+   "es": "Francia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fr.png",
+   "svg": "https://flagcdn.com/fr.svg"
+  }
+ },
+ {
+  "name": "French Guiana",
+  "alpha2Code": "GF",
+  "population": 254541,
+  "region": "Americas",
+  "translations": {
+   "es": "Guayana Francesa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gf.png",
+   "svg": "https://flagcdn.com/gf.svg"
+  }
+ },
+ {
+  "name": "French Polynesia",
+  "alpha2Code": "PF",
+  "population": 280904,
+  "region": "Oceania",
+  "translations": {
+   "es": "Polinesia Francesa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pf.png",
+   "svg": "https://flagcdn.com/pf.svg"
+  }
+ },
+ {
+  "name": "French Southern Territories",
+  "alpha2Code": "TF",
+  "population": 140,
+  "region": "Africa",
+  "translations": {
+   "es": "Tierras Australes y Antárticas Francesas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tf.png",
+   "svg": "https://flagcdn.com/tf.svg"
+  }
+ },
+ {
+  "name": "Gabon",
+  "alpha2Code": "GA",
+  "population": 2225728,
+  "region": "Africa",
+  "translations": {
+   "es": "Gabón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ga.png",
+   "svg": "https://flagcdn.com/ga.svg"
+  }
+ },
+ {
+  "name": "Gambia",
+  "alpha2Code": "GM",
+  "population": 2416664,
+  "region": "Africa",
+  "translations": {
+   "es": "Gambia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gm.png",
+   "svg": "https://flagcdn.com/gm.svg"
+  }
+ },
+ {
+  "name": "Georgia",
+  "alpha2Code": "GE",
+  "population": 3714000,
+  "region": "Asia",
+  "translations": {
+   "es": "Georgia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ge.png",
+   "svg": "https://flagcdn.com/ge.svg"
+  }
+ },
+ {
+  "name": "Germany",
+  "alpha2Code": "DE",
+  "population": 83240525,
+  "region": "Europe",
+  "translations": {
+   "es": "Alemania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/de.png",
+   "svg": "https://flagcdn.com/de.svg"
+  }
+ },
+ {
+  "name": "Ghana",
+  "alpha2Code": "GH",
+  "population": 31072945,
+  "region": "Africa",
+  "translations": {
+   "es": "Ghana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gh.png",
+   "svg": "https://flagcdn.com/gh.svg"
+  }
+ },
+ {
+  "name": "Gibraltar",
+  "alpha2Code": "GI",
+  "population": 33691,
+  "region": "Europe",
+  "translations": {
+   "es": "Gibraltar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gi.png",
+   "svg": "https://flagcdn.com/gi.svg"
+  }
+ },
+ {
+  "name": "Greece",
+  "alpha2Code": "GR",
+  "population": 10715549,
+  "region": "Europe",
+  "translations": {
+   "es": "Grecia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gr.png",
+   "svg": "https://flagcdn.com/gr.svg"
+  }
+ },
+ {
+  "name": "Greenland",
+  "alpha2Code": "GL",
+  "population": 56367,
+  "region": "Americas",
+  "translations": {
+   "es": "Groenlandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gl.png",
+   "svg": "https://flagcdn.com/gl.svg"
+  }
+ },
+ {
+  "name": "Grenada",
+  "alpha2Code": "GD",
+  "population": 112519,
+  "region": "Americas",
+  "translations": {
+   "es": "Grenada"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gd.png",
+   "svg": "https://flagcdn.com/gd.svg"
+  }
+ },
+ {
+  "name": "Guadeloupe",
+  "alpha2Code": "GP",
+  "population": 400132,
+  "region": "Americas",
+  "translations": {
+   "es": "Guadalupe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gp.png",
+   "svg": "https://flagcdn.com/gp.svg"
+  }
+ },
+ {
+  "name": "Guam",
+  "alpha2Code": "GU",
+  "population": 168783,
+  "region": "Oceania",
+  "translations": {
+   "es": "Guam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gu.png",
+   "svg": "https://flagcdn.com/gu.svg"
+  }
+ },
+ {
+  "name": "Guatemala",
+  "alpha2Code": "GT",
+  "population": 16858333,
+  "region": "Americas",
+  "translations": {
+   "es": "Guatemala"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gt.png",
+   "svg": "https://flagcdn.com/gt.svg"
+  }
+ },
+ {
+  "name": "Guernsey",
+  "alpha2Code": "GG",
+  "population": 62999,
+  "region": "Europe",
+  "translations": {
+   "es": "Guernsey"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gg.png",
+   "svg": "https://flagcdn.com/gg.svg"
+  }
+ },
+ {
+  "name": "Guinea",
+  "alpha2Code": "GN",
+  "population": 13132792,
+  "region": "Africa",
+  "translations": {
+   "es": "Guinea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gn.png",
+   "svg": "https://flagcdn.com/gn.svg"
+  }
+ },
+ {
+  "name": "Guinea-Bissau",
+  "alpha2Code": "GW",
+  "population": 1967998,
+  "region": "Africa",
+  "translations": {
+   "es": "Guinea-Bisáu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gw.png",
+   "svg": "https://flagcdn.com/gw.svg"
+  }
+ },
+ {
+  "name": "Guyana",
+  "alpha2Code": "GY",
+  "population": 786559,
+  "region": "Americas",
+  "translations": {
+   "es": "Guyana"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gy.png",
+   "svg": "https://flagcdn.com/gy.svg"
+  }
+ },
+ {
+  "name": "Haiti",
+  "alpha2Code": "HT",
+  "population": 11402533,
+  "region": "Americas",
+  "translations": {
+   "es": "Haiti"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ht.png",
+   "svg": "https://flagcdn.com/ht.svg"
+  }
+ },
+ {
+  "name": "Heard Island and McDonald Islands",
+  "alpha2Code": "HM",
+  "population": 0,
+  "region": "Polar",
+  "translations": {
+   "es": "Islas Heard y McDonald"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hm.png",
+   "svg": "https://flagcdn.com/hm.svg"
+  }
+ },
+ {
+  "name": "Vatican City",
+  "alpha2Code": "VA",
+  "population": 451,
+  "region": "Europe",
+  "translations": {
+   "es": "Santa Sede"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/va.png",
+   "svg": "https://flagcdn.com/va.svg"
+  }
+ },
+ {
+  "name": "Honduras",
+  "alpha2Code": "HN",
+  "population": 9904608,
+  "region": "Americas",
+  "translations": {
+   "es": "Honduras"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hn.png",
+   "svg": "https://flagcdn.com/hn.svg"
+  }
+ },
+ {
+  "name": "Hong Kong",
+  "alpha2Code": "HK",
+  "population": 7481800,
+  "region": "Asia",
+  "translations": {
+   "es": "Hong Kong"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hk.png",
+   "svg": "https://flagcdn.com/hk.svg"
+  }
+ },
+ {
+  "name": "Hungary",
+  "alpha2Code": "HU",
+  "population": 9749763,
+  "region": "Europe",
+  "translations": {
+   "es": "Hungría"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/hu.png",
+   "svg": "https://flagcdn.com/hu.svg"
+  }
+ },
+ {
+  "name": "Iceland",
+  "alpha2Code": "IS",
+  "population": 366425,
+  "region": "Europe",
+  "translations": {
+   "es": "Islandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/is.png",
+   "svg": "https://flagcdn.com/is.svg"
+  }
+ },
+ {
+  "name": "India",
+  "alpha2Code": "IN",
+  "population": 1380004385,
+  "region": "Asia",
+  "translations": {
+   "es": "India"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/in.png",
+   "svg": "https://flagcdn.com/in.svg"
+  }
+ },
+ {
+  "name": "Indonesia",
+  "alpha2Code": "ID",
+  "population": 273523621,
+  "region": "Asia",
+  "translations": {
+   "es": "Indonesia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/id.png",
+   "svg": "https://flagcdn.com/id.svg"
+  }
+ },
+ {
+  "name": "Côte d'Ivoire",
+  "alpha2Code": "CI",
+  "population": 26378275,
+  "region": "Africa",
+  "translations": {
+   "es": "Costa de Marfil"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ci.png",
+   "svg": "https://flagcdn.com/ci.svg"
+  }
+ },
+ {
+  "name": "Iran (Islamic Republic of)",
+  "alpha2Code": "IR",
+  "population": 83992953,
+  "region": "Asia",
+  "translations": {
+   "es": "Iran"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ir.png",
+   "svg": "https://flagcdn.com/ir.svg"
+  }
+ },
+ {
+  "name": "Iraq",
+  "alpha2Code": "IQ",
+  "population": 40222503,
+  "region": "Asia",
+  "translations": {
+   "es": "Irak"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/iq.png",
+   "svg": "https://flagcdn.com/iq.svg"
+  }
+ },
+ {
+  "name": "Ireland",
+  "alpha2Code": "IE",
+  "population": 4994724,
+  "region": "Europe",
+  "translations": {
+   "es": "Irlanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ie.png",
+   "svg": "https://flagcdn.com/ie.svg"
+  }
+ },
+ {
+  "name": "Isle of Man",
+  "alpha2Code": "IM",
+  "population": 85032,
+  "region": "Europe",
+  "translations": {
+   "es": "Isla de Man"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/im.png",
+   "svg": "https://flagcdn.com/im.svg"
+  }
+ },
+ {
+  "name": "Israel",
+  "alpha2Code": "IL",
+  "population": 9216900,
+  "region": "Asia",
+  "translations": {
+   "es": "Israel"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/il.png",
+   "svg": "https://flagcdn.com/il.svg"
+  }
+ },
+ {
+  "name": "Italy",
+  "alpha2Code": "IT",
+  "population": 59554023,
+  "region": "Europe",
+  "translations": {
+   "es": "Italia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/it.png",
+   "svg": "https://flagcdn.com/it.svg"
+  }
+ },
+ {
+  "name": "Jamaica",
+  "alpha2Code": "JM",
+  "population": 2961161,
+  "region": "Americas",
+  "translations": {
+   "es": "Jamaica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jm.png",
+   "svg": "https://flagcdn.com/jm.svg"
+  }
+ },
+ {
+  "name": "Japan",
+  "alpha2Code": "JP",
+  "population": 125836021,
+  "region": "Asia",
+  "translations": {
+   "es": "Japón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jp.png",
+   "svg": "https://flagcdn.com/jp.svg"
+  }
+ },
+ {
+  "name": "Jersey",
+  "alpha2Code": "JE",
+  "population": 100800,
+  "region": "Europe",
+  "translations": {
+   "es": "Jersey"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/je.png",
+   "svg": "https://flagcdn.com/je.svg"
+  }
+ },
+ {
+  "name": "Jordan",
+  "alpha2Code": "JO",
+  "population": 10203140,
+  "region": "Asia",
+  "translations": {
+   "es": "Jordania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/jo.png",
+   "svg": "https://flagcdn.com/jo.svg"
+  }
+ },
+ {
+  "name": "Kazakhstan",
+  "alpha2Code": "KZ",
+  "population": 18754440,
+  "region": "Asia",
+  "translations": {
+   "es": "Kazajistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kz.png",
+   "svg": "https://flagcdn.com/kz.svg"
+  }
+ },
+ {
+  "name": "Kenya",
+  "alpha2Code": "KE",
+  "population": 53771300,
+  "region": "Africa",
+  "translations": {
+   "es": "Kenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ke.png",
+   "svg": "https://flagcdn.com/ke.svg"
+  }
+ },
+ {
+  "name": "Kiribati",
+  "alpha2Code": "KI",
+  "population": 119446,
+  "region": "Oceania",
+  "translations": {
+   "es": "Kiribati"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ki.png",
+   "svg": "https://flagcdn.com/ki.svg"
+  }
+ },
+ {
+  "name": "Kuwait",
+  "alpha2Code": "KW",
+  "population": 4270563,
+  "region": "Asia",
+  "translations": {
+   "es": "Kuwait"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kw.png",
+   "svg": "https://flagcdn.com/kw.svg"
+  }
+ },
+ {
+  "name": "Kyrgyzstan",
+  "alpha2Code": "KG",
+  "population": 6591600,
+  "region": "Asia",
+  "translations": {
+   "es": "Kirguizistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kg.png",
+   "svg": "https://flagcdn.com/kg.svg"
+  }
+ },
+ {
+  "name": "Lao People's Democratic Republic",
+  "alpha2Code": "LA",
+  "population": 7275556,
+  "region": "Asia",
+  "translations": {
+   "es": "Laos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/la.png",
+   "svg": "https://flagcdn.com/la.svg"
+  }
+ },
+ {
+  "name": "Latvia",
+  "alpha2Code": "LV",
+  "population": 1901548,
+  "region": "Europe",
+  "translations": {
+   "es": "Letonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lv.png",
+   "svg": "https://flagcdn.com/lv.svg"
+  }
+ },
+ {
+  "name": "Lebanon",
+  "alpha2Code": "LB",
+  "population": 6825442,
+  "region": "Asia",
+  "translations": {
+   "es": "Líbano"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lb.png",
+   "svg": "https://flagcdn.com/lb.svg"
+  }
+ },
+ {
+  "name": "Lesotho",
+  "alpha2Code": "LS",
+  "population": 2142252,
+  "region": "Africa",
+  "translations": {
+   "es": "Lesotho"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ls.png",
+   "svg": "https://flagcdn.com/ls.svg"
+  }
+ },
+ {
+  "name": "Liberia",
+  "alpha2Code": "LR",
+  "population": 5057677,
+  "region": "Africa",
+  "translations": {
+   "es": "Liberia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lr.png",
+   "svg": "https://flagcdn.com/lr.svg"
+  }
+ },
+ {
+  "name": "Libya",
+  "alpha2Code": "LY",
+  "population": 6871287,
+  "region": "Africa",
+  "translations": {
+   "es": "Libia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ly.png",
+   "svg": "https://flagcdn.com/ly.svg"
+  }
+ },
+ {
+  "name": "Liechtenstein",
+  "alpha2Code": "LI",
+  "population": 38137,
+  "region": "Europe",
+  "translations": {
+   "es": "Liechtenstein"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/li.png",
+   "svg": "https://flagcdn.com/li.svg"
+  }
+ },
+ {
+  "name": "Lithuania",
+  "alpha2Code": "LT",
+  "population": 2794700,
+  "region": "Europe",
+  "translations": {
+   "es": "Lituania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lt.png",
+   "svg": "https://flagcdn.com/lt.svg"
+  }
+ },
+ {
+  "name": "Luxembourg",
+  "alpha2Code": "LU",
+  "population": 632275,
+  "region": "Europe",
+  "translations": {
+   "es": "Luxemburgo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lu.png",
+   "svg": "https://flagcdn.com/lu.svg"
+  }
+ },
+ {
+  "name": "Macao",
+  "alpha2Code": "MO",
+  "population": 649342,
+  "region": "Asia",
+  "translations": {
+   "es": "Macao"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mo.png",
+   "svg": "https://flagcdn.com/mo.svg"
+  }
+ },
+ {
+  "name": "North Macedonia",
+  "alpha2Code": "MK",
+  "population": 2083380,
+  "region": "Europe",
+  "translations": {
+   "es": "Macedonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mk.png",
+   "svg": "https://flagcdn.com/mk.svg"
+  }
+ },
+ {
+  "name": "Madagascar",
+  "alpha2Code": "MG",
+  "population": 27691019,
+  "region": "Africa",
+  "translations": {
+   "es": "Madagascar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mg.png",
+   "svg": "https://flagcdn.com/mg.svg"
+  }
+ },
+ {
+  "name": "Malawi",
+  "alpha2Code": "MW",
+  "population": 19129955,
+  "region": "Africa",
+  "translations": {
+   "es": "Malawi"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mw.png",
+   "svg": "https://flagcdn.com/mw.svg"
+  }
+ },
+ {
+  "name": "Malaysia",
+  "alpha2Code": "MY",
+  "population": 32365998,
+  "region": "Asia",
+  "translations": {
+   "es": "Malasia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/my.png",
+   "svg": "https://flagcdn.com/my.svg"
+  }
+ },
+ {
+  "name": "Maldives",
+  "alpha2Code": "MV",
+  "population": 540542,
+  "region": "Asia",
+  "translations": {
+   "es": "Maldivas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mv.png",
+   "svg": "https://flagcdn.com/mv.svg"
+  }
+ },
+ {
+  "name": "Mali",
+  "alpha2Code": "ML",
+  "population": 20250834,
+  "region": "Africa",
+  "translations": {
+   "es": "Mali"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ml.png",
+   "svg": "https://flagcdn.com/ml.svg"
+  }
+ },
+ {
+  "name": "Malta",
+  "alpha2Code": "MT",
+  "population": 525285,
+  "region": "Europe",
+  "translations": {
+   "es": "Malta"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mt.png",
+   "svg": "https://flagcdn.com/mt.svg"
+  }
+ },
+ {
+  "name": "Marshall Islands",
+  "alpha2Code": "MH",
+  "population": 59194,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Marshall"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mh.png",
+   "svg": "https://flagcdn.com/mh.svg"
+  }
+ },
+ {
+  "name": "Martinique",
+  "alpha2Code": "MQ",
+  "population": 378243,
+  "region": "Americas",
+  "translations": {
+   "es": "Martinica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mq.png",
+   "svg": "https://flagcdn.com/mq.svg"
+  }
+ },
+ {
+  "name": "Mauritania",
+  "alpha2Code": "MR",
+  "population": 4649660,
+  "region": "Africa",
+  "translations": {
+   "es": "Mauritania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mr.png",
+   "svg": "https://flagcdn.com/mr.svg"
+  }
+ },
+ {
+  "name": "Mauritius",
+  "alpha2Code": "MU",
+  "population": 1265740,
+  "region": "Africa",
+  "translations": {
+   "es": "Mauricio"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mu.png",
+   "svg": "https://flagcdn.com/mu.svg"
+  }
+ },
+ {
+  "name": "Mayotte",
+  "alpha2Code": "YT",
+  "population": 226915,
+  "region": "Africa",
+  "translations": {
+   "es": "Mayotte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/yt.png",
+   "svg": "https://flagcdn.com/yt.svg"
+  }
+ },
+ {
+  "name": "Mexico",
+  "alpha2Code": "MX",
+  "population": 128932753,
+  "region": "Americas",
+  "translations": {
+   "es": "México"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mx.png",
+   "svg": "https://flagcdn.com/mx.svg"
+  }
+ },
+ {
+  "name": "Micronesia (Federated States of)",
+  "alpha2Code": "FM",
+  "population": 115021,
+  "region": "Oceania",
+  "translations": {
+   "es": "Micronesia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/fm.png",
+   "svg": "https://flagcdn.com/fm.svg"
+  }
+ },
+ {
+  "name": "Moldova (Republic of)",
+  "alpha2Code": "MD",
+  "population": 2617820,
+  "region": "Europe",
+  "translations": {
+   "es": "Moldavia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/md.png",
+   "svg": "https://flagcdn.com/md.svg"
+  }
+ },
+ {
+  "name": "Monaco",
+  "alpha2Code": "MC",
+  "population": 39244,
+  "region": "Europe",
+  "translations": {
+   "es": "Mónaco"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mc.png",
+   "svg": "https://flagcdn.com/mc.svg"
+  }
+ },
+ {
+  "name": "Mongolia",
+  "alpha2Code": "MN",
+  "population": 3278292,
+  "region": "Asia",
+  "translations": {
+   "es": "Mongolia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mn.png",
+   "svg": "https://flagcdn.com/mn.svg"
+  }
+ },
+ {
+  "name": "Montenegro",
+  "alpha2Code": "ME",
+  "population": 621718,
+  "region": "Europe",
+  "translations": {
+   "es": "Montenegro"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/me.png",
+   "svg": "https://flagcdn.com/me.svg"
+  }
+ },
+ {
+  "name": "Montserrat",
+  "alpha2Code": "MS",
+  "population": 4922,
+  "region": "Americas",
+  "translations": {
+   "es": "Montserrat"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ms.png",
+   "svg": "https://flagcdn.com/ms.svg"
+  }
+ },
+ {
+  "name": "Morocco",
+  "alpha2Code": "MA",
+  "population": 36910558,
+  "region": "Africa",
+  "translations": {
+   "es": "Marruecos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ma.png",
+   "svg": "https://flagcdn.com/ma.svg"
+  }
+ },
+ {
+  "name": "Mozambique",
+  "alpha2Code": "MZ",
+  "population": 31255435,
+  "region": "Africa",
+  "translations": {
+   "es": "Mozambique"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mz.png",
+   "svg": "https://flagcdn.com/mz.svg"
+  }
+ },
+ {
+  "name": "Myanmar",
+  "alpha2Code": "MM",
+  "population": 54409794,
+  "region": "Asia",
+  "translations": {
+   "es": "Myanmar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mm.png",
+   "svg": "https://flagcdn.com/mm.svg"
+  }
+ },
+ {
+  "name": "Namibia",
+  "alpha2Code": "NA",
+  "population": 2540916,
+  "region": "Africa",
+  "translations": {
+   "es": "Namibia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/na.png",
+   "svg": "https://flagcdn.com/na.svg"
+  }
+ },
+ {
+  "name": "Nauru",
+  "alpha2Code": "NR",
+  "population": 10834,
+  "region": "Oceania",
+  "translations": {
+   "es": "Nauru"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nr.png",
+   "svg": "https://flagcdn.com/nr.svg"
+  }
+ },
+ {
+  "name": "Nepal",
+  "alpha2Code": "NP",
+  "population": 29136808,
+  "region": "Asia",
+  "translations": {
+   "es": "Nepal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/np.png",
+   "svg": "https://flagcdn.com/np.svg"
+  }
+ },
+ {
+  "name": "Netherlands",
+  "alpha2Code": "NL",
+  "population": 17441139,
+  "region": "Europe",
+  "translations": {
+   "es": "Países Bajos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nl.png",
+   "svg": "https://flagcdn.com/nl.svg"
+  }
+ },
+ {
+  "name": "New Caledonia",
+  "alpha2Code": "NC",
+  "population": 271960,
+  "region": "Oceania",
+  "translations": {
+   "es": "Nueva Caledonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nc.png",
+   "svg": "https://flagcdn.com/nc.svg"
+  }
+ },
+ {
+  "name": "New Zealand",
+  "alpha2Code": "NZ",
+  "population": 5084300,
+  "region": "Oceania",
+  "translations": {
+   "es": "Nueva Zelanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nz.png",
+   "svg": "https://flagcdn.com/nz.svg"
+  }
+ },
+ {
+  "name": "Nicaragua",
+  "alpha2Code": "NI",
+  "population": 6624554,
+  "region": "Americas",
+  "translations": {
+   "es": "Nicaragua"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ni.png",
+   "svg": "https://flagcdn.com/ni.svg"
+  }
+ },
+ {
+  "name": "Niger",
+  "alpha2Code": "NE",
+  "population": 24206636,
+  "region": "Africa",
+  "translations": {
+   "es": "Níger"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ne.png",
+   "svg": "https://flagcdn.com/ne.svg"
+  }
+ },
+ {
+  "name": "Nigeria",
+  "alpha2Code": "NG",
+  "population": 206139587,
+  "region": "Africa",
+  "translations": {
+   "es": "Nigeria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ng.png",
+   "svg": "https://flagcdn.com/ng.svg"
+  }
+ },
+ {
+  "name": "Niue",
+  "alpha2Code": "NU",
+  "population": 1470,
+  "region": "Oceania",
+  "translations": {
+   "es": "Niue"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nu.png",
+   "svg": "https://flagcdn.com/nu.svg"
+  }
+ },
+ {
+  "name": "Norfolk Island",
+  "alpha2Code": "NF",
+  "population": 2302,
+  "region": "Oceania",
+  "translations": {
+   "es": "Isla de Norfolk"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/nf.png",
+   "svg": "https://flagcdn.com/nf.svg"
+  }
+ },
+ {
+  "name": "Korea (Democratic People's Republic of)",
+  "alpha2Code": "KP",
+  "population": 25778815,
+  "region": "Asia",
+  "translations": {
+   "es": "Corea del Norte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kp.png",
+   "svg": "https://flagcdn.com/kp.svg"
+  }
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "alpha2Code": "MP",
+  "population": 57557,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Marianas del Norte"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mp.png",
+   "svg": "https://flagcdn.com/mp.svg"
+  }
+ },
+ {
+  "name": "Norway",
+  "alpha2Code": "NO",
+  "population": 5379475,
+  "region": "Europe",
+  "translations": {
+   "es": "Noruega"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/no.png",
+   "svg": "https://flagcdn.com/no.svg"
+  }
+ },
+ {
+  "name": "Oman",
+  "alpha2Code": "OM",
+  "population": 5106622,
+  "region": "Asia",
+  "translations": {
+   "es": "Omán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/om.png",
+   "svg": "https://flagcdn.com/om.svg"
+  }
+ },
+ {
+  "name": "Pakistan",
+  "alpha2Code": "PK",
+  "population": 220892331,
+  "region": "Asia",
+  "translations": {
+   "es": "Pakistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pk.png",
+   "svg": "https://flagcdn.com/pk.svg"
+  }
+ },
+ {
+  "name": "Palau",
+  "alpha2Code": "PW",
+  "population": 18092,
+  "region": "Oceania",
+  "translations": {
+   "es": "Palau"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pw.png",
+   "svg": "https://flagcdn.com/pw.svg"
+  }
+ },
+ {
+  "name": "Palestine, State of",
+  "alpha2Code": "PS",
+  "population": 4803269,
+  "region": "Asia",
+  "translations": {
+   "es": "Palestina"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ps.png",
+   "svg": "https://flagcdn.com/ps.svg"
+  }
+ },
+ {
+  "name": "Panama",
+  "alpha2Code": "PA",
+  "population": 4314768,
+  "region": "Americas",
+  "translations": {
+   "es": "Panamá"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pa.png",
+   "svg": "https://flagcdn.com/pa.svg"
+  }
+ },
+ {
+  "name": "Papua New Guinea",
+  "alpha2Code": "PG",
+  "population": 8947027,
+  "region": "Oceania",
+  "translations": {
+   "es": "Papúa Nueva Guinea"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pg.png",
+   "svg": "https://flagcdn.com/pg.svg"
+  }
+ },
+ {
+  "name": "Paraguay",
+  "alpha2Code": "PY",
+  "population": 7132530,
+  "region": "Americas",
+  "translations": {
+   "es": "Paraguay"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/py.png",
+   "svg": "https://flagcdn.com/py.svg"
+  }
+ },
+ {
+  "name": "Peru",
+  "alpha2Code": "PE",
+  "population": 32971846,
+  "region": "Americas",
+  "translations": {
+   "es": "Perú"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pe.png",
+   "svg": "https://flagcdn.com/pe.svg"
+  }
+ },
+ {
+  "name": "Philippines",
+  "alpha2Code": "PH",
+  "population": 109581085,
+  "region": "Asia",
+  "translations": {
+   "es": "Filipinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ph.png",
+   "svg": "https://flagcdn.com/ph.svg"
+  }
+ },
+ {
+  "name": "Pitcairn",
+  "alpha2Code": "PN",
+  "population": 56,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Pitcairn"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pn.png",
+   "svg": "https://flagcdn.com/pn.svg"
+  }
+ },
+ {
+  "name": "Poland",
+  "alpha2Code": "PL",
+  "population": 37950802,
+  "region": "Europe",
+  "translations": {
+   "es": "Polonia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pl.png",
+   "svg": "https://flagcdn.com/pl.svg"
+  }
+ },
+ {
+  "name": "Portugal",
+  "alpha2Code": "PT",
+  "population": 10305564,
+  "region": "Europe",
+  "translations": {
+   "es": "Portugal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pt.png",
+   "svg": "https://flagcdn.com/pt.svg"
+  }
+ },
+ {
+  "name": "Puerto Rico",
+  "alpha2Code": "PR",
+  "population": 3194034,
+  "region": "Americas",
+  "translations": {
+   "es": "Puerto Rico"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pr.png",
+   "svg": "https://flagcdn.com/pr.svg"
+  }
+ },
+ {
+  "name": "Qatar",
+  "alpha2Code": "QA",
+  "population": 2881060,
+  "region": "Asia",
+  "translations": {
+   "es": "Catar"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/qa.png",
+   "svg": "https://flagcdn.com/qa.svg"
+  }
+ },
+ {
+  "name": "Republic of Kosovo",
+  "alpha2Code": "XK",
+  "population": 1775378,
+  "region": "Europe",
+  "translations": {
+   "es": "Kosovo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/xk.png",
+   "svg": "https://flagcdn.com/xk.svg"
+  }
+ },
+ {
+  "name": "Réunion",
+  "alpha2Code": "RE",
+  "population": 840974,
+  "region": "Africa",
+  "translations": {
+   "es": "Reunión"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/re.png",
+   "svg": "https://flagcdn.com/re.svg"
+  }
+ },
+ {
+  "name": "Romania",
+  "alpha2Code": "RO",
+  "population": 19286123,
+  "region": "Europe",
+  "translations": {
+   "es": "Rumania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ro.png",
+   "svg": "https://flagcdn.com/ro.svg"
+  }
+ },
+ {
+  "name": "Russian Federation",
+  "alpha2Code": "RU",
+  "population": 144104080,
+  "region": "Europe",
+  "translations": {
+   "es": "Rusia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ru.png",
+   "svg": "https://flagcdn.com/ru.svg"
+  }
+ },
+ {
+  "name": "Rwanda",
+  "alpha2Code": "RW",
+  "population": 12952209,
+  "region": "Africa",
+  "translations": {
+   "es": "Ruanda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/rw.png",
+   "svg": "https://flagcdn.com/rw.svg"
+  }
+ },
+ {
+  "name": "Saint Barthélemy",
+  "alpha2Code": "BL",
+  "population": 9417,
+  "region": "Americas",
+  "translations": {
+   "es": "San Bartolomé"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/bl.png",
+   "svg": "https://flagcdn.com/bl.svg"
+  }
+ },
+ {
+  "name": "Saint Helena, Ascension and Tristan da Cunha",
+  "alpha2Code": "SH",
+  "population": 4255,
+  "region": "Africa",
+  "translations": {
+   "es": "Santa Helena"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sh.png",
+   "svg": "https://flagcdn.com/sh.svg"
+  }
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "alpha2Code": "KN",
+  "population": 53192,
+  "region": "Americas",
+  "translations": {
+   "es": "San Cristóbal y Nieves"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kn.png",
+   "svg": "https://flagcdn.com/kn.svg"
+  }
+ },
+ {
+  "name": "Saint Lucia",
+  "alpha2Code": "LC",
+  "population": 183629,
+  "region": "Americas",
+  "translations": {
+   "es": "Santa Lucía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lc.png",
+   "svg": "https://flagcdn.com/lc.svg"
+  }
+ },
+ {
+  "name": "Saint Martin (French part)",
+  "alpha2Code": "MF",
+  "population": 38659,
+  "region": "Americas",
+  "translations": {
+   "es": "Saint Martin"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/mf.png",
+   "svg": "https://flagcdn.com/mf.svg"
+  }
+ },
+ {
+  "name": "Saint Pierre and Miquelon",
+  "alpha2Code": "PM",
+  "population": 6069,
+  "region": "Americas",
+  "translations": {
+   "es": "San Pedro y Miquelón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/pm.png",
+   "svg": "https://flagcdn.com/pm.svg"
+  }
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "alpha2Code": "VC",
+  "population": 110947,
+  "region": "Americas",
+  "translations": {
+   "es": "San Vicente y Granadinas"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vc.png",
+   "svg": "https://flagcdn.com/vc.svg"
+  }
+ },
+ {
+  "name": "Samoa",
+  "alpha2Code": "WS",
+  "population": 198410,
+  "region": "Oceania",
+  "translations": {
+   "es": "Samoa"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ws.png",
+   "svg": "https://flagcdn.com/ws.svg"
+  }
+ },
+ {
+  "name": "San Marino",
+  "alpha2Code": "SM",
+  "population": 33938,
+  "region": "Europe",
+  "translations": {
+   "es": "San Marino"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sm.png",
+   "svg": "https://flagcdn.com/sm.svg"
+  }
+ },
+ {
+  "name": "Sao Tome and Principe",
+  "alpha2Code": "ST",
+  "population": 219161,
+  "region": "Africa",
+  "translations": {
+   "es": "Santo Tomé y Príncipe"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/st.png",
+   "svg": "https://flagcdn.com/st.svg"
+  }
+ },
+ {
+  "name": "Saudi Arabia",
+  "alpha2Code": "SA",
+  "population": 34813867,
+  "region": "Asia",
+  "translations": {
+   "es": "Arabia Saudí"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sa.png",
+   "svg": "https://flagcdn.com/sa.svg"
+  }
+ },
+ {
+  "name": "Senegal",
+  "alpha2Code": "SN",
+  "population": 16743930,
+  "region": "Africa",
+  "translations": {
+   "es": "Senegal"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sn.png",
+   "svg": "https://flagcdn.com/sn.svg"
+  }
+ },
+ {
+  "name": "Serbia",
+  "alpha2Code": "RS",
+  "population": 6908224,
+  "region": "Europe",
+  "translations": {
+   "es": "Serbia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/rs.png",
+   "svg": "https://flagcdn.com/rs.svg"
+  }
+ },
+ {
+  "name": "Seychelles",
+  "alpha2Code": "SC",
+  "population": 98462,
+  "region": "Africa",
+  "translations": {
+   "es": "Seychelles"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sc.png",
+   "svg": "https://flagcdn.com/sc.svg"
+  }
+ },
+ {
+  "name": "Sierra Leone",
+  "alpha2Code": "SL",
+  "population": 7976985,
+  "region": "Africa",
+  "translations": {
+   "es": "Sierra Leone"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sl.png",
+   "svg": "https://flagcdn.com/sl.svg"
+  }
+ },
+ {
+  "name": "Singapore",
+  "alpha2Code": "SG",
+  "population": 5685807,
+  "region": "Asia",
+  "translations": {
+   "es": "Singapur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sg.png",
+   "svg": "https://flagcdn.com/sg.svg"
+  }
+ },
+ {
+  "name": "Sint Maarten (Dutch part)",
+  "alpha2Code": "SX",
+  "population": 40812,
+  "region": "Americas",
+  "translations": {
+   "es": "Sint Maarten (Dutch part)"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sx.png",
+   "svg": "https://flagcdn.com/sx.svg"
+  }
+ },
+ {
+  "name": "Slovakia",
+  "alpha2Code": "SK",
+  "population": 5458827,
+  "region": "Europe",
+  "translations": {
+   "es": "República Eslovaca"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sk.png",
+   "svg": "https://flagcdn.com/sk.svg"
+  }
+ },
+ {
+  "name": "Slovenia",
+  "alpha2Code": "SI",
+  "population": 2100126,
+  "region": "Europe",
+  "translations": {
+   "es": "Eslovenia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/si.png",
+   "svg": "https://flagcdn.com/si.svg"
+  }
+ },
+ {
+  "name": "Solomon Islands",
+  "alpha2Code": "SB",
+  "population": 686878,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Salomón"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sb.png",
+   "svg": "https://flagcdn.com/sb.svg"
+  }
+ },
+ {
+  "name": "Somalia",
+  "alpha2Code": "SO",
+  "population": 15893219,
+  "region": "Africa",
+  "translations": {
+   "es": "Somalia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/so.png",
+   "svg": "https://flagcdn.com/so.svg"
+  }
+ },
+ {
+  "name": "South Africa",
+  "alpha2Code": "ZA",
+  "population": 59308690,
+  "region": "Africa",
+  "translations": {
+   "es": "República de Sudáfrica"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/za.png",
+   "svg": "https://flagcdn.com/za.svg"
+  }
+ },
+ {
+  "name": "South Georgia and the South Sandwich Islands",
+  "alpha2Code": "GS",
+  "population": 30,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Georgias del Sur y Sandwich del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gs.png",
+   "svg": "https://flagcdn.com/gs.svg"
+  }
+ },
+ {
+  "name": "Korea (Republic of)",
+  "alpha2Code": "KR",
+  "population": 51780579,
+  "region": "Asia",
+  "translations": {
+   "es": "Corea del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/kr.png",
+   "svg": "https://flagcdn.com/kr.svg"
+  }
+ },
+ {
+  "name": "South Sudan",
+  "alpha2Code": "SS",
+  "population": 11193729,
+  "region": "Africa",
+  "translations": {
+   "es": "Sudán del Sur"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ss.png",
+   "svg": "https://flagcdn.com/ss.svg"
+  }
+ },
+ {
+  "name": "Spain",
+  "alpha2Code": "ES",
+  "population": 47351567,
+  "region": "Europe",
+  "translations": {
+   "es": "España"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/es.png",
+   "svg": "https://flagcdn.com/es.svg"
+  }
+ },
+ {
+  "name": "Sri Lanka",
+  "alpha2Code": "LK",
+  "population": 21919000,
+  "region": "Asia",
+  "translations": {
+   "es": "Sri Lanka"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/lk.png",
+   "svg": "https://flagcdn.com/lk.svg"
+  }
+ },
+ {
+  "name": "Sudan",
+  "alpha2Code": "SD",
+  "population": 43849269,
+  "region": "Africa",
+  "translations": {
+   "es": "Sudán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sd.png",
+   "svg": "https://flagcdn.com/sd.svg"
+  }
+ },
+ {
+  "name": "Suriname",
+  "alpha2Code": "SR",
+  "population": 586634,
+  "region": "Americas",
+  "translations": {
+   "es": "Surinam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sr.png",
+   "svg": "https://flagcdn.com/sr.svg"
+  }
+ },
+ {
+  "name": "Svalbard and Jan Mayen",
+  "alpha2Code": "SJ",
+  "population": 2562,
+  "region": "Europe",
+  "translations": {
+   "es": "Islas Svalbard y Jan Mayen"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sj.png",
+   "svg": "https://flagcdn.com/sj.svg"
+  }
+ },
+ {
+  "name": "Eswatini",
+  "alpha2Code": "SZ",
+  "population": 1160164,
+  "region": "Africa",
+  "translations": {
+   "es": "Suazilandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sz.png",
+   "svg": "https://flagcdn.com/sz.svg"
+  }
+ },
+ {
+  "name": "Sweden",
+  "alpha2Code": "SE",
+  "population": 10353442,
+  "region": "Europe",
+  "translations": {
+   "es": "Suecia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/se.png",
+   "svg": "https://flagcdn.com/se.svg"
+  }
+ },
+ {
+  "name": "Switzerland",
+  "alpha2Code": "CH",
+  "population": 8636896,
+  "region": "Europe",
+  "translations": {
+   "es": "Suiza"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ch.png",
+   "svg": "https://flagcdn.com/ch.svg"
+  }
+ },
+ {
+  "name": "Syrian Arab Republic",
+  "alpha2Code": "SY",
+  "population": 17500657,
+  "region": "Asia",
+  "translations": {
+   "es": "Siria"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/sy.png",
+   "svg": "https://flagcdn.com/sy.svg"
+  }
+ },
+ {
+  "name": "Taiwan",
+  "alpha2Code": "TW",
+  "population": 23503349,
+  "region": "Asia",
+  "translations": {
+   "es": "Taiwán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tw.png",
+   "svg": "https://flagcdn.com/tw.svg"
+  }
+ },
+ {
+  "name": "Tajikistan",
+  "alpha2Code": "TJ",
+  "population": 9537642,
+  "region": "Asia",
+  "translations": {
+   "es": "Tayikistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tj.png",
+   "svg": "https://flagcdn.com/tj.svg"
+  }
+ },
+ {
+  "name": "Tanzania, United Republic of",
+  "alpha2Code": "TZ",
+  "population": 59734213,
+  "region": "Africa",
+  "translations": {
+   "es": "Tanzania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tz.png",
+   "svg": "https://flagcdn.com/tz.svg"
+  }
+ },
+ {
+  "name": "Thailand",
+  "alpha2Code": "TH",
+  "population": 69799978,
+  "region": "Asia",
+  "translations": {
+   "es": "Tailandia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/th.png",
+   "svg": "https://flagcdn.com/th.svg"
+  }
+ },
+ {
+  "name": "Timor-Leste",
+  "alpha2Code": "TL",
+  "population": 1318442,
+  "region": "Asia",
+  "translations": {
+   "es": "Timor Oriental"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tl.png",
+   "svg": "https://flagcdn.com/tl.svg"
+  }
+ },
+ {
+  "name": "Togo",
+  "alpha2Code": "TG",
+  "population": 8278737,
+  "region": "Africa",
+  "translations": {
+   "es": "Togo"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tg.png",
+   "svg": "https://flagcdn.com/tg.svg"
+  }
+ },
+ {
+  "name": "Tokelau",
+  "alpha2Code": "TK",
+  "population": 1411,
+  "region": "Oceania",
+  "translations": {
+   "es": "Islas Tokelau"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tk.png",
+   "svg": "https://flagcdn.com/tk.svg"
+  }
+ },
+ {
+  "name": "Tonga",
+  "alpha2Code": "TO",
+  "population": 105697,
+  "region": "Oceania",
+  "translations": {
+   "es": "Tonga"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/to.png",
+   "svg": "https://flagcdn.com/to.svg"
+  }
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "alpha2Code": "TT",
+  "population": 1399491,
+  "region": "Americas",
+  "translations": {
+   "es": "Trinidad y Tobago"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tt.png",
+   "svg": "https://flagcdn.com/tt.svg"
+  }
+ },
+ {
+  "name": "Tunisia",
+  "alpha2Code": "TN",
+  "population": 11818618,
+  "region": "Africa",
+  "translations": {
+   "es": "Túnez"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tn.png",
+   "svg": "https://flagcdn.com/tn.svg"
+  }
+ },
+ {
+  "name": "Turkey",
+  "alpha2Code": "TR",
+  "population": 84339067,
+  "region": "Asia",
+  "translations": {
+   "es": "Turquía"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tr.png",
+   "svg": "https://flagcdn.com/tr.svg"
+  }
+ },
+ {
+  "name": "Turkmenistan",
+  "alpha2Code": "TM",
+  "population": 6031187,
+  "region": "Asia",
+  "translations": {
+   "es": "Turkmenistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tm.png",
+   "svg": "https://flagcdn.com/tm.svg"
+  }
+ },
+ {
+  "name": "Turks and Caicos Islands",
+  "alpha2Code": "TC",
+  "population": 38718,
+  "region": "Americas",
+  "translations": {
+   "es": "Islas Turks y Caicos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tc.png",
+   "svg": "https://flagcdn.com/tc.svg"
+  }
+ },
+ {
+  "name": "Tuvalu",
+  "alpha2Code": "TV",
+  "population": 11792,
+  "region": "Oceania",
+  "translations": {
+   "es": "Tuvalu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/tv.png",
+   "svg": "https://flagcdn.com/tv.svg"
+  }
+ },
+ {
+  "name": "Uganda",
+  "alpha2Code": "UG",
+  "population": 45741000,
+  "region": "Africa",
+  "translations": {
+   "es": "Uganda"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ug.png",
+   "svg": "https://flagcdn.com/ug.svg"
+  }
+ },
+ {
+  "name": "Ukraine",
+  "alpha2Code": "UA",
+  "population": 44134693,
+  "region": "Europe",
+  "translations": {
+   "es": "Ucrania"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ua.png",
+   "svg": "https://flagcdn.com/ua.svg"
+  }
+ },
+ {
+  "name": "United Arab Emirates",
+  "alpha2Code": "AE",
+  "population": 9890400,
+  "region": "Asia",
+  "translations": {
+   "es": "Emiratos Árabes Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ae.png",
+   "svg": "https://flagcdn.com/ae.svg"
+  }
+ },
+ {
+  "name": "United Kingdom of Great Britain and Northern Ireland",
+  "alpha2Code": "GB",
+  "population": 67215293,
+  "region": "Europe",
+  "translations": {
+   "es": "Reino Unido"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/gb.png",
+   "svg": "https://flagcdn.com/gb.svg"
+  }
+ },
+ {
+  "name": "United States of America",
+  "alpha2Code": "US",
+  "population": 329484123,
+  "region": "Americas",
+  "translations": {
+   "es": "Estados Unidos"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/us.png",
+   "svg": "https://flagcdn.com/us.svg"
+  }
+ },
+ {
+  "name": "Uruguay",
+  "alpha2Code": "UY",
+  "population": 3473727,
+  "region": "Americas",
+  "translations": {
+   "es": "Uruguay"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/uy.png",
+   "svg": "https://flagcdn.com/uy.svg"
+  }
+ },
+ {
+  "name": "Uzbekistan",
+  "alpha2Code": "UZ",
+  "population": 34232050,
+  "region": "Asia",
+  "translations": {
+   "es": "Uzbekistán"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/uz.png",
+   "svg": "https://flagcdn.com/uz.svg"
+  }
+ },
+ {
+  "name": "Vanuatu",
+  "alpha2Code": "VU",
+  "population": 307150,
+  "region": "Oceania",
+  "translations": {
+   "es": "Vanuatu"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vu.png",
+   "svg": "https://flagcdn.com/vu.svg"
+  }
+ },
+ {
+  "name": "Venezuela (Bolivarian Republic of)",
+  "alpha2Code": "VE",
+  "population": 28435943,
+  "region": "Americas",
+  "translations": {
+   "es": "Venezuela"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ve.png",
+   "svg": "https://flagcdn.com/ve.svg"
+  }
+ },
+ {
+  "name": "Vietnam",
+  "alpha2Code": "VN",
+  "population": 97338583,
+  "region": "Asia",
+  "translations": {
+   "es": "Vietnam"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/vn.png",
+   "svg": "https://flagcdn.com/vn.svg"
+  }
+ },
+ {
+  "name": "Wallis and Futuna",
+  "alpha2Code": "WF",
+  "population": 11750,
+  "region": "Oceania",
+  "translations": {
+   "es": "Wallis y Futuna"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/wf.png",
+   "svg": "https://flagcdn.com/wf.svg"
+  }
+ },
+ {
+  "name": "Western Sahara",
+  "alpha2Code": "EH",
+  "population": 510713,
+  "region": "Africa",
+  "translations": {
+   "es": "Sahara Occidental"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/eh.png",
+   "svg": "https://flagcdn.com/eh.svg"
+  }
+ },
+ {
+  "name": "Yemen",
+  "alpha2Code": "YE",
+  "population": 29825968,
+  "region": "Asia",
+  "translations": {
+   "es": "Yemen"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/ye.png",
+   "svg": "https://flagcdn.com/ye.svg"
+  }
+ },
+ {
+  "name": "Zambia",
+  "alpha2Code": "ZM",
+  "population": 18383956,
+  "region": "Africa",
+  "translations": {
+   "es": "Zambia"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/zm.png",
+   "svg": "https://flagcdn.com/zm.svg"
+  }
+ },
+ {
+  "name": "Zimbabwe",
+  "alpha2Code": "ZW",
+  "population": 14862927,
+  "region": "Africa",
+  "translations": {
+   "es": "Zimbabue"
+  },
+  "flags": {
+   "png": "https://flagcdn.com/w320/zw.png",
+   "svg": "https://flagcdn.com/zw.svg"
+  }
+ }
+]

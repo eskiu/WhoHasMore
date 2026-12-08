@@ -4,6 +4,7 @@ import { context } from "./context/FunctionContext"
 import Spinner from './Spinner';
 import Footer from './Footer';
 import { Link } from 'react-router-dom'
+import { POPULATION_YEAR } from './data/meta'
 
 function FlagContainer() {
 
@@ -87,7 +88,7 @@ function FlagContainer() {
                         </div>
                         <div className="info-container">
                             <h2>{twoCountry[0]?.translations.es}</h2>
-                            <p>Poblacion: {formatNumber(twoCountry[0]?.population)}</p>
+                            <p>Población ({POPULATION_YEAR}): {formatNumber(twoCountry[0]?.population)}</p>
                         </div>
                     </div>
                     <div className="secondCountry" >
@@ -96,7 +97,7 @@ function FlagContainer() {
                         </div>
                         <div className="info-container">
                             <h2>{twoCountry[1]?.translations.es}</h2>
-                            {isCorrect ? <p>Poblacion: {formatNumber(twoCountry[1]?.population)}</p> : <div className="btn-container">
+                            {isCorrect ? <p>Población ({POPULATION_YEAR}): {formatNumber(twoCountry[1]?.population)}</p> : <div className="btn-container">
                                 <span>tiene</span>
                                 <button className="btn2" onClick={() => { isHigher(twoCountry[1]?.population) }} disabled={isCorrect || isWrong} >Más población</button>
                                 <button className="btn1" onClick={() => { isLower(twoCountry[1]?.population) }} disabled={isCorrect || isWrong}>Menos población</button>
@@ -113,7 +114,7 @@ function FlagContainer() {
                         <div className='wrong-answer'>
                             <div className="wrong-answer-txt">
                                 <h1>¡BUEN INTENTO!</h1>
-                                <p>{twoCountry[1]?.translations.es} tiene {formatNumber(twoCountry[1]?.population)} habitantes.
+                                <p>{twoCountry[1]?.translations.es} tenía {formatNumber(twoCountry[1]?.population)} habitantes en {POPULATION_YEAR}.
                                     <br />
                                     Tu puntuación fue de: {counter}
                                 </p>
